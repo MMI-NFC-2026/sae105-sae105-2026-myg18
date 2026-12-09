@@ -119,6 +119,10 @@ button {
   color: inherit;
 }
 
+address {
+  font-style: normal;
+}
+
 /* Titre/1 */
 h1 {
   margin: 0 0 var(--espace-4);
@@ -276,8 +280,11 @@ main > section,
   flex-wrap: wrap;
 }
 
+/* margin plutôt que des espaces dans le texte généré : en fin de ligne,
+   un espace de content collapse et "/" colle à l'élément suivant */
 .fil-ariane li:not(:last-child)::after {
-  content: " / ";
+  content: "/";
+  margin-inline: var(--espace-1);
 }
 
 .fil-ariane a {
