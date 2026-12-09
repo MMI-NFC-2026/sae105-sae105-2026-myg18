@@ -568,6 +568,54 @@ main > section,
   font-size: var(--taille-s);
 }
 
+/* Page producteurs : filtres sans JS + compteur */
+.filtres {
+  margin-bottom: var(--espace-5);
+  padding: var(--espace-4);
+  border: 0;
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-alt);
+}
+
+.filtres legend {
+  padding: 0;
+  font-family: "Bricolage Grotesque", Georgia, serif;
+  font-weight: 600;
+  font-size: var(--taille-l);
+}
+
+.filtres .champ {
+  margin-top: var(--espace-4);
+  margin-bottom: 0;
+}
+
+.filtres label {
+  display: block;
+  margin-bottom: var(--espace-2);
+  font-weight: 700;
+  font-size: var(--taille-s);
+}
+
+.filtres select {
+  width: 100%;
+  min-height: var(--cible);
+  padding: var(--espace-3) var(--espace-4);
+  border: var(--trait-fin) solid var(--couleur-bordure-champ);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-page);
+  font: inherit;
+  font-size: var(--taille-m);
+}
+
+.filtres .bouton {
+  margin-top: var(--espace-5);
+}
+
+.liste-producteurs__compteur {
+  margin-bottom: var(--espace-4);
+  font-weight: 700;
+}
+
 
 /* 4. Utilitaires
    -------------------------------------------------------------------------- */
