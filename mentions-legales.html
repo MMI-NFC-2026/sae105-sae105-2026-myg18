@@ -10,23 +10,23 @@
 <body>
   <header class="entete">
     <a class="entete__logo" href="index.html">
-      <img src="assets/icons/logo.svg" alt="Les Pieds dans la Terre — retour à l’accueil" width="40" height="40">
+      <img src="assets/icons/logo-soleil.svg" alt="" width="24" height="24">
+      Les Pieds dans la Terre
     </a>
 
-    <button class="entete__bouton-menu" type="button" popovertarget="menu">
+    <button class="entete__bouton-menu" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
       <img src="assets/icons/menu.svg" alt="" width="24" height="24">
-      Menu
     </button>
 
     <nav class="menu" id="menu" popover aria-label="Menu principal">
-      <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide">
-        <img src="assets/icons/fermer.svg" alt="Fermer le menu" width="24" height="24">
+      <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Fermer le menu">
+        <img src="assets/icons/fermer.svg" alt="" width="24" height="24">
       </button>
       <ul class="menu__liste">
+        <li><a href="index.html">Accueil</a></li>
         <li><a href="producteurs.html">Les producteurs</a></li>
         <li><a href="l-amap.html">L’AMAP</a></li>
         <li><a href="contact.html">Contact et adhésion</a></li>
-        <li><a href="mentions-legales.html" aria-current="page">Mentions légales</a></li>
       </ul>
     </nav>
   </header>
