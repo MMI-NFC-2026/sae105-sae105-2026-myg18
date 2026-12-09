@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page non trouvée — Les Pieds dans la Terre</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="entete__logo" href="index.html">
+      <img src="assets/icons/logo.svg" alt="Les Pieds dans la Terre — retour à l’accueil" width="40" height="40">
+    </a>
+  </header>
+
+  <main>
+    <section class="page-404" aria-labelledby="page-titre">
+      <p class="page-404__etiquette">404</p>
+      <h1 id="page-titre">Cette page n’existe pas</h1>
+      <p>
+        Le lien que vous avez suivi est peut-être incomplet, ou la page a changé d’adresse.
+        Cherchez ce que vous voyiez, ou retournez à l’accueil.
+      </p>
+
+      <!--
+        Formulaire de recherche sans backend propre au site : on délègue la recherche à un
+        moteur externe restreint à notre domaine (site:…), plutôt que d'inventer un moteur
+        de recherche interne. Technique vue en TD R113 Hébergement, annexe « Formulaire de
+        recherche », semaine 3 — mais sans le JS d'Alpine.js de l'exemple (un seul champ,
+        pré-rempli avec le préfixe « site: », modifiable au clavier, plutôt que deux champs
+        du même nom qu'un vrai formulaire HTML ne saurait pas combiner sans script).
+      -->
+      <form class="recherche-404" action="https://duckduckgo.com/" method="get">
+        <label for="recherche-404-q">Rechercher sur le site</label>
+        <input type="search" id="recherche-404-q" name="q" value="site:piedsdanslaterre.fr " required>
+        <button type="submit">Rechercher</button>
+      </form>
+
+      <p><a class="bouton bouton--principal" href="index.html">Retour à l’accueil</a></p>
+    </section>
+  </main>
+
+  <footer class="pied-de-page">
+    <p class="pied-de-page__nom">Les Pieds dans la Terre</p>
+    <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+    <address class="pied-de-page__adresse">
+      préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+      distribution chaque jeudi, 18 h – 19 h 30
+    </address>
+    <p><a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a></p>
+    <p><a href="tel:+33353010066">03 53 01 00 66</a></p>
+    <nav aria-label="Pied de page">
+      <ul class="pied-de-page__liens">
+        <li><a href="producteurs.html">Les producteurs</a></li>
+        <li><a href="l-amap.html">L’AMAP</a></li>
+        <li><a href="contact.html">Contact et adhésion</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <p class="pied-de-page__copyright"><small>© 2027 Les Pieds dans la Terre — association loi 1901</small></p>
+  </footer>
+</body>
+</html>
