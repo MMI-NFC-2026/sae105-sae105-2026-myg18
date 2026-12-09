@@ -264,3 +264,70 @@ main > section,
   text-underline-offset: var(--espace-1);
 }
 
+/* Fil d'Ariane — liens volontairement sous 44 px (choix assumé, padding compensé) */
+.fil-ariane {
+  padding-block: var(--espace-3);
+  font-size: var(--taille-s);
+  color: var(--couleur-texte-secondaire);
+}
+
+.fil-ariane ol {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.fil-ariane li:not(:last-child)::after {
+  content: " / ";
+}
+
+.fil-ariane a {
+  padding: var(--espace-1);
+  text-decoration: underline;
+}
+
+/* Étiquette : pilule, capitales, interlettrage +4 % */
+.accroche__etiquette,
+.carte-producteur__etiquette,
+.fiche-producteur__etiquette,
+.page-404__etiquette {
+  display: inline-block;
+  padding: var(--espace-1) var(--espace-3);
+  border-radius: var(--rayon-pilule);
+  background-color: var(--couleur-surface-doux);
+  color: var(--couleur-texte-principal);
+  font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: var(--taille-s);
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Bouton : pilule, icône flèche, cible ≥ 44 px (ici 48) */
+.bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espace-2);
+  min-height: 48px;
+  padding: var(--espace-3) var(--espace-5);
+  border-radius: var(--rayon-pilule);
+  font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: var(--taille-m);
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bouton--principal {
+  border: 0;
+  background-color: var(--couleur-accent);
+  color: var(--couleur-texte-inverse);
+}
+
+.bouton--secondaire {
+  border: var(--trait-epais) solid var(--couleur-texte-principal);
+  background: none;
+  color: var(--couleur-texte-principal);
+}
+
