@@ -755,6 +755,89 @@ main > section,
   font-size: var(--taille-s);
 }
 
+/* Page contact */
+.contact {
+  padding-block: var(--espace-6);
+}
+
+.formulaire-contact {
+  margin: var(--espace-5) 0;
+}
+
+.champ {
+  margin-bottom: var(--espace-4);
+}
+
+.champ label {
+  display: block;
+  margin-bottom: var(--espace-2);
+  font-weight: 700;
+  font-size: var(--taille-s);
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  width: 100%;
+  min-height: var(--cible);
+  padding: var(--espace-3) var(--espace-4);
+  border: var(--trait-fin) solid var(--couleur-bordure-champ);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-page);
+  font: inherit;
+  font-size: var(--taille-m);
+}
+
+.champ textarea {
+  min-height: calc(var(--cible) * 3);
+  resize: vertical;
+}
+
+.champ__aide {
+  display: block;
+  margin-top: var(--espace-2);
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-s);
+}
+
+.champ__facultatif {
+  font-weight: 400;
+  color: var(--couleur-texte-secondaire);
+}
+
+.champ--case {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-2);
+}
+
+.champ--case input {
+  width: var(--espace-5);
+  height: var(--espace-5);
+  min-height: 0;
+  flex-shrink: 0;
+  margin-top: 2px;
+  accent-color: var(--couleur-accent);
+}
+
+.champ--case label {
+  margin: 0;
+  font-weight: 400;
+  font-size: var(--taille-m);
+}
+
+.coordonnees {
+  margin: var(--espace-5) 0;
+}
+
+.contact__plan {
+  margin-top: var(--espace-4);
+  border-radius: var(--rayon-carte);
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background-color: var(--couleur-surface-alt);
+}
+
 
 /* 4. Utilitaires
    -------------------------------------------------------------------------- */
