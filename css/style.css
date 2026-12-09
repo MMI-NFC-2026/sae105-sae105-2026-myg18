@@ -616,6 +616,73 @@ main > section,
   font-weight: 700;
 }
 
+/* Fiches producteur (ferme-du-grand-jardin, verger-des-cotes) */
+.fiche-producteur {
+  padding-block: var(--espace-6);
+}
+
+.fiche-producteur__photo {
+  margin: var(--espace-4) 0;
+}
+
+.fiche-producteur__photo figcaption {
+  margin-top: var(--espace-2);
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-s);
+}
+
+.infos-pratiques {
+  margin: var(--espace-5) 0;
+}
+
+.infos-pratiques dt {
+  margin-top: var(--espace-4);
+  color: var(--couleur-texte-secondaire);
+  font-weight: 700;
+  font-size: var(--taille-s);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.infos-pratiques dt:first-child {
+  margin-top: 0;
+}
+
+.infos-pratiques dd {
+  margin: 0;
+}
+
+.saisons {
+  margin: var(--espace-5) 0;
+}
+
+.saisons img {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.galerie {
+  display: flex;
+  gap: var(--espace-2);
+  margin: var(--espace-5) 0;
+}
+
+.galerie li {
+  flex: 1;
+}
+
+.galerie .photo-duotone {
+  aspect-ratio: 1 / 1;
+}
+
+.fiche-producteur h2 {
+  margin-top: var(--espace-6);
+}
+
+.fiche-producteur .carte-producteur {
+  margin-top: var(--espace-3);
+}
+
 
 /* 4. Utilitaires
    -------------------------------------------------------------------------- */
