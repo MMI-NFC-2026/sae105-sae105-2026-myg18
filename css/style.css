@@ -746,8 +746,10 @@ main > section,
 
 .partenaires li {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: var(--espace-2);
   padding: var(--espace-4);
   border: var(--trait-fin) solid var(--couleur-bordure-deco);
   border-radius: var(--rayon-carte);
