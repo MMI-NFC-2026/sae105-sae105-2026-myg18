@@ -860,6 +860,42 @@ main > section,
   font-size: var(--taille-s);
 }
 
+/* Page 404 */
+.page-404 {
+  padding-block: var(--espace-6);
+}
+
+.recherche-404 {
+  margin: var(--espace-5) 0;
+}
+
+.recherche-404 label {
+  display: block;
+  margin-bottom: var(--espace-2);
+  font-weight: 700;
+  font-size: var(--taille-s);
+}
+
+.recherche-404 input {
+  width: 100%;
+  min-height: var(--cible);
+  margin-bottom: var(--espace-4);
+  padding: var(--espace-3) var(--espace-4) var(--espace-3) var(--espace-7);
+  border: var(--trait-fin) solid var(--couleur-bordure-champ);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-page);
+  background-image: url("../assets/icons/recherche.svg");
+  background-repeat: no-repeat;
+  background-position: var(--espace-3) center;
+  background-size: 20px;
+  font: inherit;
+  font-size: var(--taille-m);
+}
+
+.page-404 > p:last-child {
+  margin-top: var(--espace-4);
+}
+
 
 /* 4. Utilitaires
    -------------------------------------------------------------------------- */
