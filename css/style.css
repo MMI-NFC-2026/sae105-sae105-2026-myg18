@@ -159,7 +159,7 @@ p {
 /* Focus clavier visible partout (accessibilité) */
 :focus-visible {
   outline: var(--trait-epais) solid var(--couleur-texte-principal);
-  outline-offset: 2px;
+  outline-offset: var(--trait-epais);
 }
 
 /* Le contenu ne touche pas les bords de l'écran */
