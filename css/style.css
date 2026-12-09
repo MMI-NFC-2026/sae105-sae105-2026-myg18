@@ -534,6 +534,20 @@ main > section,
   color: var(--couleur-texte-inverse-doux);
 }
 
+/* Ligne icône + texte, réutilisée pied de page / coordonnées contact / saisons */
+.pied-de-page__contact,
+.coordonnees li,
+.saisons li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espace-2);
+  margin-bottom: var(--espace-3);
+}
+
+.pied-de-page__contact a {
+  color: inherit;
+}
+
 .pied-de-page__liens {
   display: flex;
   flex-direction: column;
