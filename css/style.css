@@ -331,3 +331,31 @@ main > section,
   color: var(--couleur-texte-principal);
 }
 
+/* Bichromie des photos (défi de la charte) : grayscale + contraste sur fond
+   duotone clair (mix-blend-mode: multiply), puis calque duotone sombre par
+   dessus en mode éclaircir. Le calque du dessus est un ::after : il lui faut
+   un conteneur, d'où le <span> autour de chaque <img>. */
+.photo-duotone {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--couleur-duotone-clair);
+  border-radius: var(--rayon-carte);
+}
+
+.photo-duotone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.45);
+  mix-blend-mode: multiply;
+}
+
+.photo-duotone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--couleur-duotone-sombre);
+  mix-blend-mode: lighten;
+}
+
