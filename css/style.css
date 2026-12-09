@@ -683,6 +683,78 @@ main > section,
   margin-top: var(--espace-3);
 }
 
+/* Page L'AMAP */
+.presentation-amap {
+  padding-block: var(--espace-6);
+}
+
+.presentation-amap__video {
+  width: 100%;
+  margin: var(--espace-4) 0 var(--espace-5);
+  border-radius: var(--rayon-carte);
+}
+
+.presentation-amap h2 {
+  margin-top: var(--espace-6);
+}
+
+/* Citation : carte sombre autonome, comme le témoignage de l'accueil */
+.citation {
+  margin: var(--espace-5) 0;
+  padding: var(--espace-5);
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-inverse);
+  color: var(--couleur-texte-inverse);
+}
+
+.citation p {
+  margin: 0 0 var(--espace-3);
+  font-size: var(--taille-l);
+  line-height: 1.45;
+}
+
+.citation footer {
+  color: var(--couleur-texte-inverse-doux);
+  font-weight: 700;
+  font-size: var(--taille-s);
+}
+
+.equipe {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-4);
+  margin: var(--espace-5) 0;
+}
+
+.equipe__nom {
+  margin: 0;
+  font-weight: 700;
+}
+
+.equipe__role {
+  margin: 0;
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-s);
+}
+
+.partenaires {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--espace-3);
+  margin: var(--espace-5) 0;
+}
+
+.partenaires li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--espace-4);
+  border: var(--trait-fin) solid var(--couleur-bordure-deco);
+  border-radius: var(--rayon-carte);
+  text-align: center;
+  font-size: var(--taille-s);
+}
+
 
 /* 4. Utilitaires
    -------------------------------------------------------------------------- */
