@@ -359,3 +359,83 @@ main > section,
   mix-blend-mode: lighten;
 }
 
+/* Accroche */
+.accroche {
+  padding-block: var(--espace-6);
+}
+
+.accroche__photo {
+  margin-top: var(--espace-5);
+  aspect-ratio: 3 / 2;
+}
+
+/* Liste des producteurs + carrousel */
+.liste-producteurs {
+  padding-block: var(--espace-6);
+}
+
+.carrousel-commandes {
+  display: flex;
+  justify-content: space-between;
+  margin-block: var(--espace-5);
+}
+
+.carrousel-commandes__precedent,
+.carrousel-commandes__suivant {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: var(--trait-fin) solid var(--couleur-texte-principal);
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+
+.carrousel-commandes__precedent img {
+  transform: rotate(180deg);
+}
+
+.liste-producteurs__cartes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espace-5);
+}
+
+.carte-producteur {
+  border-radius: var(--rayon-carte);
+  background-color: var(--couleur-surface-alt);
+  overflow: hidden;
+}
+
+.carte-producteur__lien {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.carte-producteur__photo {
+  border-radius: 0;
+  aspect-ratio: 3 / 2;
+}
+
+.carte-producteur__etiquette,
+.carte-producteur__titre,
+.carte-producteur__info {
+  margin: var(--espace-1) var(--espace-4) 0;
+}
+
+.carte-producteur__titre {
+  margin-top: var(--espace-3);
+}
+
+.carte-producteur__info {
+  color: var(--couleur-texte-secondaire);
+  font-size: var(--taille-s);
+}
+
+.carte-producteur__info:last-child {
+  margin-bottom: var(--espace-4);
+}
+
