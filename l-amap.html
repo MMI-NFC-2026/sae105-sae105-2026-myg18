@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L’AMAP — Les Pieds dans la Terre</title>
+  <meta name="description" content="L’histoire de l’AMAP Les Pieds dans la Terre, son équipe et ses partenaires à Seloncourt.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="entete__logo" href="index.html">
+      <img src="assets/icons/logo.svg" alt="Les Pieds dans la Terre — retour à l’accueil" width="40" height="40">
+    </a>
+
+    <button class="entete__bouton-menu" type="button" popovertarget="menu">
+      <img src="assets/icons/menu.svg" alt="" width="24" height="24">
+      Menu
+    </button>
+
+    <nav class="menu" id="menu" popover aria-label="Menu principal">
+      <button class="menu__fermer" type="button" popovertarget="menu" popovertargetaction="hide">
+        <img src="assets/icons/fermer.svg" alt="Fermer le menu" width="24" height="24">
+      </button>
+      <ul class="menu__liste">
+        <li><a href="producteurs.html">Les producteurs</a></li>
+        <li><a href="l-amap.html" aria-current="page">L’AMAP</a></li>
+        <li><a href="contact.html">Contact et adhésion</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <nav class="fil-ariane" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li aria-current="page">L’AMAP</li>
+      </ol>
+    </nav>
+
+    <section class="presentation-amap" aria-labelledby="page-titre">
+      <h1 id="page-titre">L’AMAP</h1>
+      <p class="presentation-amap__chapo">
+        Créée en 2009, l’AMAP Les Pieds dans la Terre réunit 90 familles et six producteurs.
+        Une association sans salarié, qui tient grâce à ses adhérents.
+      </p>
+
+      <video class="presentation-amap__video" controls width="1920" height="1080">
+        <source src="assets/video/distribution-du-jeudi.mp4" type="video/mp4">
+        <track kind="subtitles" src="assets/video/distribution-du-jeudi.vtt" srclang="fr" label="Français" default>
+        Votre navigateur ne prend pas en charge la lecture de cette vidéo.
+      </video>
+
+      <h2>Notre histoire</h2>
+      <p>
+        Tout est parti d’une projection-débat sur les circuits courts, à la salle des fêtes
+        de Seloncourt. À la sortie, une vingtaine de spectateurs ont décidé de créer une AMAP ;
+        trois mois plus tard, la première distribution avait lieu sous le préau de l’école.
+      </p>
+      <p>
+        Depuis, l’AMAP a aidé deux jeunes maraîchers à s’installer, en signant leurs premiers
+        contrats avant même la première récolte. C’est le principe : partager le risque avec
+        ceux qui produisent.
+      </p>
+
+      <blockquote class="citation">
+        <p>« Le jour où la grêle a tout détruit, les adhérents ne m’ont pas demandé de rembourser. Ils sont venus replanter. »</p>
+        <footer>— Amandine, maraîchère à la Ferme du Grand Jardin</footer>
+      </blockquote>
+
+      <h2>L’équipe</h2>
+      <ul class="equipe">
+        <li class="equipe__membre">
+          <p class="equipe__nom">Odile Mougin</p>
+          <p class="equipe__role">Présidente</p>
+        </li>
+        <li class="equipe__membre">
+          <p class="equipe__nom">Samir Kaci</p>
+          <p class="equipe__role">Coordinateur des contrats</p>
+        </li>
+        <li class="equipe__membre">
+          <p class="equipe__nom">Léna Roy</p>
+          <p class="equipe__role">Responsable des distributions</p>
+        </li>
+      </ul>
+
+      <h2>Nos partenaires</h2>
+      <ul class="partenaires">
+        <li>École des Cerisiers</li>
+        <li>Collectif Circuits Courts 25</li>
+        <li>Épicerie solidaire L’Escale</li>
+        <li>Jardins partagés de la Combe</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="pied-de-page">
+    <p class="pied-de-page__nom">Les Pieds dans la Terre</p>
+    <p>AMAP — Association pour le maintien d’une agriculture paysanne</p>
+    <address class="pied-de-page__adresse">
+      préau de l’école des Cerisiers, 5 rue des Griottiers, 25230 Seloncourt<br>
+      distribution chaque jeudi, 18 h – 19 h 30
+    </address>
+    <p><a href="mailto:amap@piedsdanslaterre.fr">amap@piedsdanslaterre.fr</a></p>
+    <p><a href="tel:+33353010066">03 53 01 00 66</a></p>
+    <nav aria-label="Pied de page">
+      <ul class="pied-de-page__liens">
+        <li><a href="producteurs.html">Les producteurs</a></li>
+        <li><a href="l-amap.html">L’AMAP</a></li>
+        <li><a href="contact.html">Contact et adhésion</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+      </ul>
+    </nav>
+    <p class="pied-de-page__copyright"><small>© 2027 Les Pieds dans la Terre — association loi 1901</small></p>
+  </footer>
+</body>
+</html>
