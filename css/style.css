@@ -410,6 +410,20 @@ main > section,
   gap: var(--espace-5);
 }
 
+/* Carrousel de l'accueil : même technique que le TP3 R112 (scroll-snap-type,
+   overflow-x, scroll-behavior) — ici en rangée au lieu d'une colonne. */
+.liste-producteurs__cartes--carrousel {
+  flex-direction: row;
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.liste-producteurs__cartes--carrousel > li {
+  flex: 0 0 85%;
+  scroll-snap-align: center;
+}
+
 .carte-producteur {
   border-radius: var(--rayon-carte);
   background-color: var(--couleur-surface-alt);
