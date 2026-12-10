@@ -387,10 +387,25 @@ html:has(.menu:popover-open) {
   padding-block: var(--espace-6);
 }
 
-.carrousel-commandes {
-  display: flex;
-  justify-content: space-between;
+/* Flèches posées sur la photo plutôt qu'au-dessus des cartes — même
+   technique que le TP3 R112 (.carousel__viewport / .carousel__controls). */
+.carrousel-viewport {
+  position: relative;
   margin-block: var(--espace-5);
+}
+
+.carrousel-commandes {
+  position: absolute;
+  inset: 0;
+  z-index: 1; /* sans ça, les photos (position: relative) passent devant : les deux
+    sont "positionnés sans z-index", donc empilés dans l'ordre du HTML, où les
+    photos viennent après */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--espace-4);
+  margin: 0;
+  pointer-events: none;
 }
 
 .carrousel-commandes__precedent,
@@ -402,7 +417,8 @@ html:has(.menu:popover-open) {
   height: 48px;
   border: var(--trait-fin) solid var(--couleur-texte-principal);
   border-radius: 50%;
-  background: none;
+  background-color: rgb(244 238 227 / 0.85);
+  pointer-events: auto;
   cursor: pointer;
 }
 
