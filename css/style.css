@@ -201,6 +201,12 @@ main > section,
   background: none;
 }
 
+/* Figer la page en arrière-plan pendant que le menu est ouvert (même technique
+   que le TP2 R112) : :has() fait remonter l'état du popover jusqu'à html. */
+html:has(.menu:popover-open) {
+  overflow: hidden;
+}
+
 /* Menu : popover plein écran, fond inverse (CM : transition native du popover + fondu) */
 .menu {
   inset: 0;
