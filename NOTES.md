@@ -65,4 +65,4 @@ J'ai trouvé un bug en testant les clics en vrai (pas en relisant le code) : apr
 
 ## L’IA
 
-J'ai utilisé Claude Code en cas de problème que j'arrivais pas à résoudre et je lui demandais donc de m'expliquer comment faire afin que je le retienne et que j'aprenne. Je l'ai aussi parfois utilisé pour des tâches très répétitive, toujours en vérifiant bien que ce qu'il avait fait correspondait à mes attentes et à la manière dont je voulais le faire.
+J'ai utilisé Claude Code en cas de problème que j'arrivais pas à résoudre et je lui demandais donc de m'expliquer comment faire afin que je le retienne et que j'aprenne. Je l'ai aussi parfois utilisé pour des tâches très répétitive, toujours en vérifiant bien que ce qu'il avait fait correspondait à mes attentes et à la manière dont je voulais le faire. Je l'ai également fait intervenir afin de vérifier que je n'avais pas fait d'erreur que je n'aurait pas trouvé seul. Enfin je l'ai aussi utilisé à certain moment dans la mise à jour de ma maquette figma toujours en gardant une utilisation réfléchi.
