@@ -898,6 +898,38 @@ main > section,
   margin-top: var(--espace-4);
 }
 
+/* Tableau des prix des contrats (demande client, issue #2) */
+.contrats__scroll {
+  margin: var(--espace-4) 0 var(--espace-3);
+  overflow-x: auto;
+}
+
+.contrats {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--taille-s);
+  white-space: nowrap;
+}
+
+.contrats th,
+.contrats td {
+  padding: var(--espace-2) var(--espace-3);
+  border-bottom: var(--trait-fin) solid var(--couleur-bordure-deco);
+  text-align: left;
+}
+
+.contrats th {
+  background-color: var(--couleur-surface-alt);
+  font-weight: 700;
+}
+
+.contrats th:nth-child(3),
+.contrats th:nth-child(4),
+.contrats td:nth-child(3),
+.contrats td:nth-child(4) {
+  text-align: right;
+}
+
 
 /* 4. Utilitaires
    -------------------------------------------------------------------------- */
