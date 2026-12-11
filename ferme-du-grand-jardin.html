@@ -6,6 +6,7 @@
   <title>La Ferme du Grand Jardin — Les Pieds dans la Terre</title>
   <meta name="description" content="La Ferme du Grand Jardin, à Bavans : légumes de saison en agriculture biologique, livrés chaque jeudi à l’AMAP Les Pieds dans la Terre.">
   <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="src/js/lightbox.js"></script>
 </head>
 <body>
   <header class="entete">
@@ -54,10 +55,12 @@
         au fil de l’année, en agriculture biologique. Ils livrent l’AMAP depuis sa création.
       </p>
       <figure class="fiche-producteur__photo">
-        <span class="photo-duotone">
-          <img src="medias/item-1-la-ferme-du-grand-jardin.jpg"
-          alt="Des rangs de légumes sous une serre." width="1280" height="1920" loading="lazy">
-        </span>
+        <button type="button" class="photo-agrandir" data-full-img="medias/item-1-la-ferme-du-grand-jardin.jpg" data-legende="Les serres de la ferme, en plein mois de janvier." aria-label="Agrandir la photo : Des rangs de légumes sous une serre.">
+          <span class="photo-duotone">
+            <img src="medias/item-1-la-ferme-du-grand-jardin.jpg"
+            alt="Des rangs de légumes sous une serre." width="1280" height="1920" loading="lazy">
+          </span>
+        </button>
         <figcaption>Les serres de la ferme, en plein mois de janvier.</figcaption>
       </figure>
 
@@ -103,12 +106,20 @@
 
       <h2>En images</h2>
       <ul class="galerie">
-        <li><span class="photo-duotone">
-  <img src="medias/fiche-1-galerie-1.jpg" alt="Des mains qui récoltent des carottes." width="1280" height="1920" loading="lazy">
-</span></li>
-        <li><span class="photo-duotone">
-  <img src="medias/fiche-1-galerie-2.jpg" alt="Un panier de légumes à la distribution." width="1280" height="1920" loading="lazy">
-</span></li>
+        <li>
+          <button type="button" class="photo-agrandir" data-full-img="medias/fiche-1-galerie-1.jpg" aria-label="Agrandir la photo : Des mains qui récoltent des carottes.">
+            <span class="photo-duotone">
+              <img src="medias/fiche-1-galerie-1.jpg" alt="Des mains qui récoltent des carottes." width="1280" height="1920" loading="lazy">
+            </span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="photo-agrandir" data-full-img="medias/fiche-1-galerie-2.jpg" aria-label="Agrandir la photo : Un panier de légumes à la distribution.">
+            <span class="photo-duotone">
+              <img src="medias/fiche-1-galerie-2.jpg" alt="Un panier de légumes à la distribution." width="1280" height="1920" loading="lazy">
+            </span>
+          </button>
+        </li>
       </ul>
 
       <h2>Un autre producteur ?</h2>
@@ -125,6 +136,22 @@
         </a>
       </article>
     </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Photo en grand">
+      <img src="" alt="">
+      <figcaption hidden></figcaption>
+      <div class="lightbox__commandes">
+        <button type="button" class="lightbox__precedent" aria-label="Photo précédente">
+          <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+        </button>
+        <button type="button" class="lightbox__suivant" aria-label="Photo suivante">
+          <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+      <button type="button" class="lightbox__fermer" aria-label="Fermer la photo">
+        <img src="assets/icons/fermer.svg" alt="" width="24" height="24">
+      </button>
+    </dialog>
   </main>
 
   <footer class="pied-de-page">

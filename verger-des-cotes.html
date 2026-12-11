@@ -6,6 +6,7 @@
   <title>Le Verger des Côtes — Les Pieds dans la Terre</title>
   <meta name="description" content="Le Verger des Côtes, à Hérimoncourt : fruits de saison et jus de pomme en agriculture biologique, livrés à l’AMAP Les Pieds dans la Terre.">
   <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="src/js/lightbox.js"></script>
 </head>
 <body>
   <header class="entete">
@@ -54,10 +55,12 @@
         sur les côtes d’Hérimoncourt, dont des variétés anciennes qu’on ne trouve plus ailleurs.
       </p>
       <figure class="fiche-producteur__photo">
-        <span class="photo-duotone">
-          <img src="medias/item-2-le-verger-des-cotes.jpg"
-          alt="Des pommes sur une branche." width="1920" height="1440" loading="lazy">
-        </span>
+        <button type="button" class="photo-agrandir" data-full-img="medias/item-2-le-verger-des-cotes.jpg" data-legende="Le verger après la récolte d’automne." aria-label="Agrandir la photo : Des pommes sur une branche.">
+          <span class="photo-duotone">
+            <img src="medias/item-2-le-verger-des-cotes.jpg"
+            alt="Des pommes sur une branche." width="1920" height="1440" loading="lazy">
+          </span>
+        </button>
         <figcaption>Le verger après la récolte d’automne.</figcaption>
       </figure>
 
@@ -103,12 +106,20 @@
 
       <h2>En images</h2>
       <ul class="galerie">
-        <li><span class="photo-duotone">
-  <img src="medias/fiche-2-galerie-1.jpg" alt="Des caisses de pommes dans une grange." width="1920" height="1280" loading="lazy">
-</span></li>
-        <li><span class="photo-duotone">
-  <img src="medias/fiche-2-galerie-2.jpg" alt="Un pressoir et du jus de pomme." width="1920" height="1280" loading="lazy">
-</span></li>
+        <li>
+          <button type="button" class="photo-agrandir" data-full-img="medias/fiche-2-galerie-1.jpg" aria-label="Agrandir la photo : Des caisses de pommes dans une grange.">
+            <span class="photo-duotone">
+              <img src="medias/fiche-2-galerie-1.jpg" alt="Des caisses de pommes dans une grange." width="1920" height="1280" loading="lazy">
+            </span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="photo-agrandir" data-full-img="medias/fiche-2-galerie-2.jpg" aria-label="Agrandir la photo : Un pressoir et du jus de pomme.">
+            <span class="photo-duotone">
+              <img src="medias/fiche-2-galerie-2.jpg" alt="Un pressoir et du jus de pomme." width="1920" height="1280" loading="lazy">
+            </span>
+          </button>
+        </li>
       </ul>
 
       <h2>Un autre producteur ?</h2>
@@ -125,6 +136,22 @@
         </a>
       </article>
     </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Photo en grand">
+      <img src="" alt="">
+      <figcaption hidden></figcaption>
+      <div class="lightbox__commandes">
+        <button type="button" class="lightbox__precedent" aria-label="Photo précédente">
+          <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+        </button>
+        <button type="button" class="lightbox__suivant" aria-label="Photo suivante">
+          <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+      <button type="button" class="lightbox__fermer" aria-label="Fermer la photo">
+        <img src="assets/icons/fermer.svg" alt="" width="24" height="24">
+      </button>
+    </dialog>
   </main>
 
   <footer class="pied-de-page">
