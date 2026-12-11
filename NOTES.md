@@ -8,7 +8,7 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : c
 
 La page 404 n'est pas du tout dans `CONTENU.md` : j'ai dû aller chercher l'étiquette, le titre, le texte d'intro et le libellé du champ de recherche directement dans la maquette.
 
-Les mentions légales avaient encore les crochets `[à compléter]` du kit pour les crédits. Je les ai remplacés par le contenu réel (mon nom, les 11 photographes Unsplash, les polices et leur licence) et j'ai reporté ça dans Figma pour que la maquette reste à jour, comme demandé dans le sujet. La vidéo reste entre crochets, je ne l'ai pas encore choisie sur Pexels.
+Les mentions légales avaient encore les crochets `[à compléter]` du kit pour les crédits. Je les ai remplacés par le contenu réel (mon nom, les 11 photographes Unsplash, les polices et leur licence) et j'ai reporté ça dans Figma pour que la maquette reste à jour, comme demandé dans le sujet. Pour la vidéo, aucun des résultats Pexels trouvés avec la phrase de recherche du kit ne fait 1 min 15 (les plus proches font 15 à 20 secondes) : j'ai choisi la plus cohérente avec la scène décrite (un maraîcher qui vend ses légumes) plutôt que d'inventer une durée qu'aucune vidéo réelle n'a.
 
 ## Le HTML
 
