@@ -719,6 +719,109 @@ html:has(.menu:popover-open) {
   margin-top: var(--espace-3);
 }
 
+/* Bouton transparent autour d'une photo cliquable (photo de fiche, galerie) :
+   annule le style natif du <button>, la photo garde exactement sa taille. */
+.photo-agrandir {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+/* Lightbox : agrandir une photo des fiches producteur — même technique que
+   le TP5 R112 (élément <dialog>, showModal()/close()), transition native du
+   dialog comme celle du popover du menu, et flèches précédent/suivant
+   positionnées comme celles du carrousel de l'accueil (TP3 R112). */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: var(--espace-6) var(--espace-5);
+  border: 0;
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espace-3);
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.2s ease, transform 0.2s ease, overlay 0.2s allow-discrete, display 0.2s allow-discrete;
+}
+
+.lightbox[open] {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@starting-style {
+  .lightbox[open] {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+.lightbox::backdrop {
+  background-color: var(--couleur-surface-inverse);
+  opacity: 0.92;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: 75vh;
+  border-radius: var(--rayon-carte);
+  object-fit: contain;
+}
+
+.lightbox figcaption {
+  color: var(--couleur-texte-inverse);
+  font-size: var(--taille-s);
+  text-align: center;
+}
+
+.lightbox__commandes {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--espace-4);
+  margin: 0;
+  pointer-events: none;
+}
+
+.lightbox__precedent,
+.lightbox__suivant,
+.lightbox__fermer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: var(--trait-fin) solid var(--couleur-texte-principal);
+  border-radius: 50%;
+  background-color: rgb(244 238 227 / 0.85);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.lightbox__precedent img {
+  transform: rotate(180deg);
+}
+
+.lightbox__fermer {
+  position: absolute;
+  top: var(--espace-4);
+  right: var(--espace-4);
+}
+
 /* Page L'AMAP */
 .presentation-amap {
   padding-block: var(--espace-6);
