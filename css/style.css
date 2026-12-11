@@ -746,7 +746,6 @@ html:has(.menu:popover-open) {
   padding: var(--espace-6) var(--espace-5);
   border: 0;
   background: none;
-  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -756,7 +755,11 @@ html:has(.menu:popover-open) {
   transition: opacity 0.2s ease, transform 0.2s ease, overlay 0.2s allow-discrete, display 0.2s allow-discrete;
 }
 
+/* display: flex seulement une fois ouverte — sinon la boîte (position: fixed,
+   inset: 0) couvre tout l'écran et intercepte les clics même invisible :
+   bug trouvé en testant un vrai clic (élémentFromPoint), pas en relisant le code. */
 .lightbox[open] {
+  display: flex;
   opacity: 1;
   transform: scale(1);
 }
