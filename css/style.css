@@ -974,9 +974,13 @@ html:has(.menu:popover-open) {
   margin: var(--espace-5) 0;
 }
 
+/* Pleine largeur d'écran : on sort l'image du padding de la section.
+   max-width doit être réaffirmé, sinon la règle générale img { max-width: 100% }
+   la recalcule sur la largeur (déjà réduite par le padding) du parent. */
 .contact__plan {
-  margin-top: var(--espace-4);
-  border-radius: var(--rayon-carte);
+  width: 100vw;
+  max-width: 100vw;
+  margin: var(--espace-4) calc(50% - 50vw) 0;
   aspect-ratio: 3 / 2;
   object-fit: cover;
   background-color: var(--couleur-surface-alt);
