@@ -776,6 +776,13 @@ html:has(.menu:popover-open) {
   opacity: 0.92;
 }
 
+/* figcaption n'est valide qu'enfant d'un figure (erreur relevée par le
+   validateur W3C) : on enveloppe la photo agrandie dans un <figure>. */
+.lightbox__figure {
+  margin: 0;
+  display: contents;
+}
+
 .lightbox img {
   max-width: 100%;
   max-height: 75vh;
