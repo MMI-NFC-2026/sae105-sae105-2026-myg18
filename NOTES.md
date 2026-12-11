@@ -47,13 +47,13 @@ J'ai mesuré la taille de chaque page en additionnant la taille de chaque fichie
 | `index.html` | 9 Ko | 2,3 Mo | — | 2,4 Mo |
 | `ferme-du-grand-jardin.html` | 7 Ko | 2,1 Mo | — | 2,2 Mo |
 | `verger-des-cotes.html` | 7 Ko | 1,8 Mo | — | 2,0 Mo |
-| `contact.html` | 6 Ko | 151 Ko | — | 258 Ko |
+| `contact.html` | 7 Ko | 616 Ko | — | 710 Ko |
 | `mentions-legales.html` | 8 Ko | 0 | — | 105 Ko |
 | `404.html` | 4 Ko | 0 | — | 102 Ko |
 
 (CSS + polices + icônes inclus dans chaque total, mais petits : autour de 100 Ko à eux tous.)
 
-Deux pages posent un vrai problème : `l-amap.html` à cause de la vidéo (11 Mo pour 18 secondes, beaucoup trop lourd), et `producteurs.html` parce qu'elle charge les 6 photos de producteurs d'un coup (3,3 Mo), alors que `loading="lazy"` ne les décale que si elles sont hors écran au chargement — ici elles sont toutes proches du haut de la page. Je dois encore redimensionner/compresser les photos (toujours à la taille du kit, jusqu'à 1920 px) et réduire la vidéo avant le rendu.
+Trois pages posent un vrai problème : `l-amap.html` à cause de la vidéo (11 Mo pour 18 secondes, beaucoup trop lourd), `producteurs.html` parce qu'elle charge les 6 photos de producteurs d'un coup (3,3 Mo), alors que `loading="lazy"` ne les décale que si elles sont hors écran au chargement — ici elles sont toutes proches du haut de la page — et `contact.html`, dont le plan d'accès (une capture d'écran, redimensionnée et compressée pour rester nette même sur un grand écran) pèse à lui seul 616 Ko pour une seule image. Je dois encore redimensionner/compresser les photos (toujours à la taille du kit, jusqu'à 1920 px) et réduire la vidéo avant le rendu.
 
 ## Le JavaScript
 
